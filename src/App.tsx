@@ -8,14 +8,14 @@ type Game = { id: string; title: string; description: string; category: string; 
 type Progress = { game_id: string; completed_rounds: number; best_score: number; last_played_at: string | null };
 
 const games: Game[] = [
-  { id: 'color-match', title: 'Color Match', description: 'Find the pairs that belong together.', category: 'Memory', duration: '5 min', difficulty: 'Gentle', color: 'coral', image: 'https://images.pexels.com/photos/792051/pexels-photo-792051.jpeg?auto=compress&cs=tinysrgb&h=650&w=940', icon: Sparkles },
-  { id: 'word-garden', title: 'Word Garden', description: 'Grow a garden one familiar word at a time.', category: 'Language', duration: '7 min', difficulty: 'Gentle', color: 'mint', image: 'https://images.pexels.com/photos/14854341/pexels-photo-14854341.jpeg?auto=compress&cs=tinysrgb&h=650&w=940', icon: Lightbulb },
-  { id: 'picture-path', title: 'Picture Path', description: 'Place everyday moments in the right order.', category: 'Thinking', duration: '6 min', difficulty: 'Steady', color: 'sun', image: 'https://images.pexels.com/photos/9099824/pexels-photo-9099824.jpeg?auto=compress&cs=tinysrgb&h=650&w=940', icon: Footprints },
-  { id: 'sound-bubbles', title: 'Sound Bubbles', description: 'Listen, notice, and tap the matching sound.', category: 'Focus', duration: '4 min', difficulty: 'Gentle', color: 'sky', image: 'https://images.pexels.com/photos/37935954/pexels-photo-37935954.jpeg?auto=compress&cs=tinysrgb&h=650&w=940', icon: Music2 },
-  { id: 'story-cards', title: 'Story Cards', description: 'Build a little story from cheerful moments.', category: 'Language', duration: '8 min', difficulty: 'Steady', color: 'peach', image: 'https://images.pexels.com/photos/6844385/pexels-photo-6844385.jpeg?auto=compress&cs=tinysrgb&h=650&w=940', icon: HeartHandshake },
-  { id: 'number-nest', title: 'Number Nest', description: 'Sort friendly numbers into their cozy homes.', category: 'Thinking', duration: '5 min', difficulty: 'Brisk', color: 'blue', image: 'https://images.pexels.com/photos/3400795/pexels-photo-3400795.jpeg?auto=compress&cs=tinysrgb&h=650&w=940', icon: Target },
-  { id: 'kind-quiz', title: 'Kind Quiz', description: 'A relaxed quiz full of familiar everyday things.', category: 'Memory', duration: '6 min', difficulty: 'Steady', color: 'lime', image: 'https://images.pexels.com/photos/3370381/pexels-photo-3370381.jpeg?auto=compress&cs=tinysrgb&h=650&w=940', icon: CircleHelp },
-  { id: 'calm-pairs', title: 'Calm Pairs', description: 'Take your time matching shapes and patterns.', category: 'Focus', duration: '4 min', difficulty: 'Gentle', color: 'teal', image: 'https://images.pexels.com/photos/11114014/pexels-photo-11114014.jpeg?auto=compress&cs=tinysrgb&h=650&w=940', icon: Brain },
+  { id: 'animal-pairs', title: 'Picture Pair Match', description: 'Match familiar animals with their little friends.', category: 'Memory', duration: '5 min', difficulty: 'Gentle', color: 'coral', image: 'https://images.pexels.com/photos/792051/pexels-photo-792051.jpeg?auto=compress&cs=tinysrgb&h=650&w=940', icon: HeartHandshake },
+  { id: 'gentle-word-search', title: 'Gentle Word Search', description: 'Find friendly words hiding in a calm little garden.', category: 'Language', duration: '7 min', difficulty: 'Gentle', color: 'mint', image: 'https://images.pexels.com/photos/14854341/pexels-photo-14854341.jpeg?auto=compress&cs=tinysrgb&h=650&w=940', icon: Lightbulb },
+  { id: 'color-shape-sequence', title: 'Color & Shape Sequence', description: 'Notice what comes next in a colorful pattern.', category: 'Focus', duration: '6 min', difficulty: 'Steady', color: 'sun', image: 'https://images.pexels.com/photos/9099824/pexels-photo-9099824.jpeg?auto=compress&cs=tinysrgb&h=650&w=940', icon: Sparkles },
+  { id: 'category-sort', title: 'Everyday Category Sort', description: 'Place familiar things in the right everyday group.', category: 'Thinking', duration: '6 min', difficulty: 'Gentle', color: 'sky', image: 'https://images.pexels.com/photos/37935954/pexels-photo-37935954.jpeg?auto=compress&cs=tinysrgb&h=650&w=940', icon: Target },
+  { id: 'different-tile', title: 'Spot the Different Tile', description: 'Find the one tile that is a little different.', category: 'Focus', duration: '5 min', difficulty: 'Steady', color: 'peach', image: 'https://images.pexels.com/photos/6844385/pexels-photo-6844385.jpeg?auto=compress&cs=tinysrgb&h=650&w=940', icon: CircleHelp },
+  { id: 'phrase-builder', title: 'Familiar Phrase Builder', description: 'Complete comforting phrases one piece at a time.', category: 'Language', duration: '7 min', difficulty: 'Gentle', color: 'blue', image: 'https://images.pexels.com/photos/3400795/pexels-photo-3400795.jpeg?auto=compress&cs=tinysrgb&h=650&w=940', icon: HeartHandshake },
+  { id: 'number-path', title: 'Number Path Order', description: 'Follow a friendly number path at your own pace.', category: 'Thinking', duration: '5 min', difficulty: 'Brisk', color: 'lime', image: 'https://images.pexels.com/photos/3370381/pexels-photo-3370381.jpeg?auto=compress&cs=tinysrgb&h=650&w=940', icon: Footprints },
+  { id: 'routine-sequencer', title: 'Daily Routine Sequencer', description: 'Put familiar daily moments in a comfortable order.', category: 'Thinking', duration: '6 min', difficulty: 'Steady', color: 'teal', image: 'https://images.pexels.com/photos/11114014/pexels-photo-11114014.jpeg?auto=compress&cs=tinysrgb&h=650&w=940', icon: Clock3 },
 ];
 const navItems: { id: Page; label: string; icon: typeof Gamepad2 }[] = [{ id: 'games', label: 'Play games', icon: Gamepad2 }, { id: 'profile', label: 'My progress', icon: Trophy }, { id: 'support', label: 'Support', icon: HeartHandshake }, { id: 'science', label: 'Why it helps', icon: Brain }];
 
@@ -59,68 +59,68 @@ function SupportPage() { const [open, setOpen] = useState<string | null>(null); 
 function SciencePage() { return <section className="page-wrap science-page"><PageIntro eyebrow="The thoughtful side of play" title="Small games. Real reasons." description="Our activities are shaped by research into cognitive stimulation, joyful routines, and the power of connection." action={<div className="research-badge"><ShieldCheck size={18} /><span>Designed with care<small>Research-informed</small></span></div>} /><div className="science-intro"><div className="science-quote"><span className="quote-mark">“</span><blockquote>Keeping the brain active in enjoyable ways can support confidence, connection, and quality of life.</blockquote><cite>Our guiding principle</cite></div><div className="science-copy"><p>There is no single game that can prevent or treat dementia. But meaningful activity can be part of a wider care plan, especially when it is enjoyable, social, and matched to a person’s abilities.</p><p>Dementia Care Brain Games focuses on the experience of playing: noticing, remembering, choosing, and sharing a moment without pressure.</p></div></div><div className="research-cards"><ResearchCard number="01" icon={Brain} title="Cognitive stimulation" copy="Activities that ask us to remember, match, sort, and notice can give different thinking skills a gentle workout." /><ResearchCard number="02" icon={HeartHandshake} title="Positive emotion" copy="Enjoyment matters. A warm, encouraging experience can make it easier to return to an activity again." /><ResearchCard number="03" icon={Users} title="Social connection" copy="Playing together creates opportunities for conversation, shared attention, and a sense of belonging." /></div><div className="sources-card"><div><p className="eyebrow">Learn more</p><h2>Explore the thinking behind the games</h2></div><div className="source-list"><span><span className="source-dot" />WHO dementia action plan</span><span><span className="source-dot" />Alzheimer's Society activity guide</span><span><span className="source-dot" />Cochrane cognitive stimulation review</span></div></div></section>; }
 function ResearchCard({ number, icon: Icon, title, copy }: { number: string; icon: typeof Brain; title: string; copy: string }) { return <article className="research-card"><div className="research-top"><span>{number}</span><Icon size={22} /></div><h3>{title}</h3><p>{copy}</p><ArrowRight size={17} /></article>; }
 
-type ChallengeMode = 'color' | 'word' | 'picture' | 'sound' | 'story' | 'number' | 'quiz' | 'pattern';
+type ChallengeMode = 'pair' | 'word' | 'sequence' | 'sort' | 'pattern' | 'story' | 'number' | 'routine';
 type Challenge = { mode: ChallengeMode; prompt: string; helper: string; choices: string[]; correct: number };
 
 function getChallenge(game: Game, level: number): Challenge {
   const cycle = (level - 1) % 4;
   const sets: Record<string, Challenge[]> = {
-    'color-match': [
-      { mode: 'color', prompt: 'Find the sunny yellow.', helper: 'Tap the color that feels warm and bright.', choices: ['sunny yellow', 'leaf green', 'sky blue', 'coral red'], correct: 0 },
-      { mode: 'color', prompt: 'Find the leaf green.', helper: 'Look for the color you might see in a garden.', choices: ['coral red', 'leaf green', 'sky blue', 'sunny yellow'], correct: 1 },
-      { mode: 'color', prompt: 'Find the sky blue.', helper: 'Choose the calm color above the clouds.', choices: ['leaf green', 'sunny yellow', 'sky blue', 'coral red'], correct: 2 },
-      { mode: 'color', prompt: 'Find the coral red.', helper: 'Tap the cheerful warm color.', choices: ['sky blue', 'coral red', 'sunny yellow', 'leaf green'], correct: 1 },
+    'animal-pairs': [
+      { mode: 'pair', prompt: 'Find the animal pair.', helper: 'Match each animal with its familiar little friend.', choices: ['cat / kitten', 'dog / puppy', 'horse / foal', 'sheep / lamb'], correct: 0 },
+      { mode: 'pair', prompt: 'Find the animal pair.', helper: 'Which two names belong together?', choices: ['bird / nest', 'cow / calf', 'fish / pond', 'rabbit / carrot'], correct: 1 },
+      { mode: 'pair', prompt: 'Find the animal pair.', helper: 'Choose the true family pair.', choices: ['duck / chick', 'lion / tree', 'bear / chair', 'goat / cloud'], correct: 0 },
+      { mode: 'pair', prompt: 'Find the animal pair.', helper: 'Look for the two names that are a natural match.', choices: ['frog / puppy', 'mouse / kitten', 'pig / piglet', 'deer / feather'], correct: 2 },
     ],
-    'word-garden': [
-      { mode: 'word', prompt: 'Which one grows in a garden?', helper: 'Choose the word that belongs among flowers and leaves.', choices: ['flower', 'pillow', 'window', 'shoe'], correct: 0 },
-      { mode: 'word', prompt: 'Which word feels kind?', helper: 'Pick a word that makes a gentle feeling.', choices: ['care', 'rush', 'noise', 'storm'], correct: 0 },
-      { mode: 'word', prompt: 'Which one can you read?', helper: 'Look for something you might hold in your hands.', choices: ['book', 'cloud', 'whistle', 'shadow'], correct: 0 },
-      { mode: 'word', prompt: 'Which one smells lovely?', helper: 'Choose something you might find in a vase.', choices: ['rose', 'spoon', 'sock', 'button'], correct: 0 },
+    'gentle-word-search': [
+      { mode: 'word', prompt: 'Find the garden word.', helper: 'Which word belongs among flowers and leaves?', choices: ['flower', 'pillow', 'window', 'shoe'], correct: 0 },
+      { mode: 'word', prompt: 'Find the kind word.', helper: 'Pick the word that makes a gentle feeling.', choices: ['care', 'rush', 'noise', 'storm'], correct: 0 },
+      { mode: 'word', prompt: 'Find the reading word.', helper: 'Choose something you might hold in your hands.', choices: ['book', 'cloud', 'whistle', 'shadow'], correct: 0 },
+      { mode: 'word', prompt: 'Find the lovely word.', helper: 'Choose something you might find in a vase.', choices: ['rose', 'spoon', 'sock', 'button'], correct: 0 },
     ],
-    'picture-path': [
-      { mode: 'picture', prompt: 'What comes first?', helper: 'Start the morning in the most natural way.', choices: ['wake up', 'eat dinner', 'go to bed', 'watch the stars'], correct: 0 },
-      { mode: 'picture', prompt: 'What comes next?', helper: 'After putting seeds in soil, what helps them grow?', choices: ['water', 'snow', 'a shoe', 'a book'], correct: 0 },
-      { mode: 'picture', prompt: 'Which shape completes the path?', helper: 'Find the shape with the same friendly rhythm.', choices: ['circle', 'triangle', 'square', 'star'], correct: cycle },
-      { mode: 'picture', prompt: 'Which moment belongs at the end?', helper: 'Choose the peaceful finish to the day.', choices: ['sleep', 'breakfast', 'a walk', 'lunch'], correct: 0 },
+    'color-shape-sequence': [
+      { mode: 'sequence', prompt: 'What colorful tile comes next?', helper: 'Follow the sequence: yellow circle, blue square, ...', choices: ['green triangle', 'red star', 'yellow circle', 'blue square'], correct: 0 },
+      { mode: 'sequence', prompt: 'What colorful tile comes next?', helper: 'Follow the sequence: red star, green triangle, ...', choices: ['blue square', 'yellow circle', 'red star', 'green triangle'], correct: 0 },
+      { mode: 'sequence', prompt: 'What colorful tile comes next?', helper: 'Follow the sequence: blue square, yellow circle, ...', choices: ['red star', 'green triangle', 'blue square', 'yellow circle'], correct: 0 },
+      { mode: 'sequence', prompt: 'What colorful tile comes next?', helper: 'Follow the sequence: green triangle, red star, ...', choices: ['yellow circle', 'blue square', 'green triangle', 'red star'], correct: 0 },
     ],
-    'sound-bubbles': [
-      { mode: 'sound', prompt: 'Tap the softest bubble.', helper: 'Choose the quiet bubble with the gentlest glow.', choices: ['soft', 'bright', 'steady', 'warm'], correct: 0 },
-      { mode: 'sound', prompt: 'Tap the brightest bubble.', helper: 'Look for the bubble that shines with energy.', choices: ['steady', 'warm', 'bright', 'soft'], correct: 2 },
-      { mode: 'sound', prompt: 'Tap the warmest bubble.', helper: 'Choose the cozy glow that feels like sunshine.', choices: ['warm', 'soft', 'steady', 'bright'], correct: 0 },
-      { mode: 'sound', prompt: 'Tap the steady bubble.', helper: 'Find the calm, even rhythm.', choices: ['bright', 'steady', 'soft', 'warm'], correct: 1 },
+    'category-sort': [
+      { mode: 'sort', prompt: 'Sort it into the kitchen.', helper: 'Which familiar item belongs in a kitchen?', choices: ['cup', 'pillow', 'shoe', 'hat'], correct: 0 },
+      { mode: 'sort', prompt: 'Sort it into the garden.', helper: 'Which one belongs among plants and flowers?', choices: ['watering can', 'blanket', 'clock', 'plate'], correct: 0 },
+      { mode: 'sort', prompt: 'Sort it into the bedroom.', helper: 'Choose what belongs in a cozy bedroom.', choices: ['pillow', 'spoon', 'raincoat', 'watering can'], correct: 0 },
+      { mode: 'sort', prompt: 'Sort it into the hallway.', helper: 'Which everyday item might wait near the door?', choices: ['coat', 'teacup', 'pillow', 'flowerpot'], correct: 0 },
     ],
-    'story-cards': [
-      { mode: 'story', prompt: 'Choose a kind ending.', helper: 'Which sentence leaves the story feeling warm?', choices: ['They shared a smile.', 'They ran away.', 'The room went dark.', 'Nobody listened.'], correct: 0 },
-      { mode: 'story', prompt: 'What would the friend bring?', helper: 'Pick something thoughtful for a visit.', choices: ['fresh flowers', 'a loud horn', 'an empty box', 'a broken chair'], correct: 0 },
-      { mode: 'story', prompt: 'Complete the happy moment.', helper: 'Choose the gentle thing the two friends did.', choices: ['sat together', 'forgot the door', 'lost the map', 'turned off the sun'], correct: 0 },
-      { mode: 'story', prompt: 'Pick the peaceful scene.', helper: 'Which image would make a lovely story ending?', choices: ['tea by the window', 'a racing storm', 'an empty road', 'a noisy crowd'], correct: 0 },
+    'different-tile': [
+      { mode: 'pattern', prompt: 'Spot the different tile.', helper: 'Three tiles match. Find the one that is different.', choices: ['dots', 'dots', 'stripes', 'dots'], correct: 2 },
+      { mode: 'pattern', prompt: 'Spot the different tile.', helper: 'Look closely at the gentle repeating pattern.', choices: ['waves', 'leaves', 'waves', 'waves'], correct: 1 },
+      { mode: 'pattern', prompt: 'Spot the different tile.', helper: 'Find the pattern that does not belong.', choices: ['leaves', 'leaves', 'leaves', 'dots'], correct: 3 },
+      { mode: 'pattern', prompt: 'Spot the different tile.', helper: 'Take your time. One tile has changed.', choices: ['stripes', 'waves', 'waves', 'waves'], correct: 0 },
     ],
-    'number-nest': [
-      { mode: 'number', prompt: 'What number comes next?', helper: 'Follow the little counting path: 2, 4, 6...', choices: ['7', '8', '9', '10'], correct: 1 },
-      { mode: 'number', prompt: 'Which number completes the pair?', helper: 'A pair likes to have two matching friends.', choices: ['1', '2', '3', '5'], correct: 1 },
-      { mode: 'number', prompt: 'Which number is the smallest?', helper: 'Choose the tiniest number for the smallest nest.', choices: ['8', '6', '3', '9'], correct: 2 },
-      { mode: 'number', prompt: 'What number comes next?', helper: 'Follow the path: 5, 10, 15...', choices: ['16', '18', '20', '25'], correct: 2 },
+    'phrase-builder': [
+      { mode: 'story', prompt: 'Complete the familiar phrase.', helper: '“Good morning, have a ___ day.”', choices: ['lovely', 'noisy', 'broken', 'empty'], correct: 0 },
+      { mode: 'story', prompt: 'Complete the familiar phrase.', helper: '“Take your time and ___ the moment.”', choices: ['enjoy', 'hide', 'forget', 'hurry'], correct: 0 },
+      { mode: 'story', prompt: 'Complete the familiar phrase.', helper: '“A little kindness goes a long ___.”', choices: ['way', 'chair', 'window', 'shoe'], correct: 0 },
+      { mode: 'story', prompt: 'Complete the familiar phrase.', helper: '“Home sweet ___.”', choices: ['home', 'garden', 'road', 'cloud'], correct: 0 },
     ],
-    'kind-quiz': [
-      { mode: 'quiz', prompt: 'Which one belongs in a kitchen?', helper: 'Choose the familiar everyday item.', choices: ['cup', 'pillow', 'shoe', 'hat'], correct: 0 },
-      { mode: 'quiz', prompt: 'Which one can fly?', helper: 'Pick the living thing with wings.', choices: ['bird', 'fish', 'cat', 'tree'], correct: 0 },
-      { mode: 'quiz', prompt: 'Which one keeps you dry?', helper: 'Choose what helps on a rainy day.', choices: ['umbrella', 'sunglasses', 'sandals', 'fan'], correct: 0 },
-      { mode: 'quiz', prompt: 'Which one tells the time?', helper: 'Find the familiar object with hands or numbers.', choices: ['clock', 'plate', 'blanket', 'bowl'], correct: 0 },
+    'number-path': [
+      { mode: 'number', prompt: 'Choose the next number.', helper: 'Follow the path: 2, 4, 6...', choices: ['7', '8', '9', '10'], correct: 1 },
+      { mode: 'number', prompt: 'Choose the next number.', helper: 'Follow the path: 1, 3, 5...', choices: ['6', '7', '8', '9'], correct: 1 },
+      { mode: 'number', prompt: 'Choose the next number.', helper: 'Follow the path: 5, 10, 15...', choices: ['16', '18', '20', '25'], correct: 2 },
+      { mode: 'number', prompt: 'Choose the next number.', helper: 'Follow the path: 10, 20, 30...', choices: ['35', '40', '45', '50'], correct: 1 },
     ],
-    'calm-pairs': [
-      { mode: 'pattern', prompt: 'Find the matching pattern.', helper: 'Tap the pattern that feels just like the example.', choices: ['dots', 'waves', 'stripes', 'leaves'], correct: 0 },
-      { mode: 'pattern', prompt: 'Find the matching pattern.', helper: 'Look for the soft repeating shape.', choices: ['waves', 'dots', 'leaves', 'stripes'], correct: 0 },
-      { mode: 'pattern', prompt: 'Find the matching pattern.', helper: 'Choose the quiet pattern that repeats evenly.', choices: ['leaves', 'stripes', 'dots', 'waves'], correct: 0 },
-      { mode: 'pattern', prompt: 'Find the matching pattern.', helper: 'Tap the simple pattern made of lines.', choices: ['stripes', 'leaves', 'waves', 'dots'], correct: 0 },
+    'routine-sequencer': [
+      { mode: 'routine', prompt: 'What usually comes first?', helper: 'Begin a calm morning in the natural order.', choices: ['wake up', 'eat dinner', 'go to bed', 'watch the stars'], correct: 0 },
+      { mode: 'routine', prompt: 'What usually comes next?', helper: 'After putting on your shoes, what might you do?', choices: ['go outside', 'turn out the light', 'eat breakfast', 'brush your teeth'], correct: 0 },
+      { mode: 'routine', prompt: 'What belongs in the evening?', helper: 'Choose the gentle end-of-day moment.', choices: ['get ready for bed', 'eat breakfast', 'leave for school', 'water the garden'], correct: 0 },
+      { mode: 'routine', prompt: 'What helps finish the day?', helper: 'Find the peaceful final step.', choices: ['sleep', 'lunch', 'morning walk', 'open the curtains'], correct: 0 },
     ],
   };
   return sets[game.id][cycle];
 }
 
 function GameArena({ challenge, level, selected, feedback, onSelect }: { challenge: Challenge; level: number; selected: number | null; feedback: 'correct' | 'try' | null; onSelect: (index: number) => void }) {
-  const colorStyles: Record<string, string> = { 'sunny yellow': '#f4c35f', 'leaf green': '#72ad82', 'sky blue': '#72b4c6', 'coral red': '#e8755c' };
-  return <div className={'game-arena arena-' + challenge.mode}><div className="arena-prompt"><p className="eyebrow">Level {level} of 30</p><h2>{challenge.prompt}</h2><p>{challenge.helper}</p></div><div className="choice-grid">{challenge.choices.map((choice, index) => { const isSelected = selected === index; const choiceState = isSelected && feedback === 'correct' ? ' choice-correct' : isSelected && feedback === 'try' ? ' choice-try' : ''; return <button key={choice} className={'choice-button' + choiceState} onClick={() => onSelect(index)} disabled={feedback === 'correct'}>{challenge.mode === 'color' && <span className="color-choice" style={{ background: colorStyles[choice] }} />}{challenge.mode === 'picture' && <span className={'shape-choice shape-' + choice} />}{challenge.mode === 'sound' && <span className={'sound-choice sound-' + choice} />}{challenge.mode === 'pattern' && <span className={'pattern-choice pattern-' + choice} />}{challenge.mode === 'number' && <span className="number-choice">{choice}</span>}<span>{choice}</span></button>; })}</div>{feedback === 'correct' && <div className="answer-feedback answer-good"><Check size={17} /><span>That feels right. Ready for the next little step?</span></div>}{feedback === 'try' && <div className="answer-feedback answer-try"><Lightbulb size={17} /><span>Take your time and try another choice.</span></div>}</div>;
+  return <div className={'game-arena arena-' + challenge.mode}><div className="arena-prompt"><p className="eyebrow">Level {level} of 30</p><h2>{challenge.prompt}</h2><p>{challenge.helper}</p></div><div className="choice-grid">{challenge.choices.map((choice, index) => { const isSelected = selected === index; const choiceState = isSelected && feedback === 'correct' ? ' choice-correct' : isSelected && feedback === 'try' ? ' choice-try' : ''; return <button key={choice + index} className={'choice-button' + choiceState} onClick={() => onSelect(index)} disabled={feedback === 'correct'}>{challenge.mode === 'pair' && <span className="pair-choice"><strong>{choice.split(' / ')[0]}</strong><small>{choice.split(' / ')[1]}</small></span>}{challenge.mode === 'sequence' && <span className={'sequence-choice sequence-' + index} />}{challenge.mode === 'sort' && <span className="sort-choice"><span /></span>}{challenge.mode === 'pattern' && <span className={'pattern-choice pattern-' + choice} />}{challenge.mode === 'number' && <span className="number-choice">{choice}</span>}{challenge.mode === 'routine' && <span className="routine-choice">{index + 1}</span>}<span>{choice}</span></button>; })}</div>{feedback === 'correct' && <div className="answer-feedback answer-good"><Check size={17} /><span>That feels right. Ready for the next little step?</span></div>}{feedback === 'try' && <div className="answer-feedback answer-try"><Lightbulb size={17} /><span>Take your time and try another choice.</span></div>}</div>;
 }
+
 
 function GameModal({ game, progress, isAuthenticated, onClose, onComplete }: { game: Game; progress?: Progress; isAuthenticated: boolean; onClose: () => void; onComplete: (game: Game) => Promise<void> }) {
   const [level, setLevel] = useState(1); const [selected, setSelected] = useState<number | null>(null); const [feedback, setFeedback] = useState<'correct' | 'try' | null>(null); const [completed, setCompleted] = useState(false); const [score, setScore] = useState(0); const Icon = game.icon; const challenge = getChallenge(game, level); const percent = ((level - 1) / 30) * 100;
